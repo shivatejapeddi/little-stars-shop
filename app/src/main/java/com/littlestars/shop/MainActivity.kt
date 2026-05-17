@@ -295,7 +295,7 @@ class MainActivity : Activity(), PaymentResultWithDataListener {
     private fun input(hintValue: String): EditText {
         return EditText(this).apply {
             hint = hintValue
-            singleLine = true
+            setSingleLine(true)
             textSize = 16f
             setPadding(dp(12), dp(8), dp(12), dp(8))
             layoutParams = LinearLayout.LayoutParams(match, wrap).withMargins(0, dp(8), 0, dp(8))

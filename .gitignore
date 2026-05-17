@@ -6,3 +6,6 @@ local.properties
 *.aab
 node_modules/
 backend/functions/node_modules/
+downloads/
+tools/
+android-sdk/
