@@ -1,0 +1,8 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+node_modules/
+backend/functions/node_modules/

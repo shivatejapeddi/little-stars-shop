@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "products",
+    "document": "rainbow-party-frock",
+    "data": {
+      "name": "Rainbow party frock",
+      "description": "Soft cotton lining with bright tulle layers.",
+      "size": "3-7Y",
+      "pricePaise": 129900
+    }
+  },
+  {
+    "collection": "products",
+    "document": "floral-summer-dress",
+    "data": {
+      "name": "Floral summer dress",
+      "description": "Lightweight everyday dress for warm days.",
+      "size": "2-6Y",
+      "pricePaise": 89900
+    }
+  },
+  {
+    "collection": "products",
+    "document": "festive-lehenga-set",
+    "data": {
+      "name": "Festive lehenga set",
+      "description": "Comfort fit set for birthdays and functions.",
+      "size": "4-9Y",
+      "pricePaise": 219900
+    }
+  }
+]
